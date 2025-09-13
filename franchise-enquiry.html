@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Mio Amore - Enquire Franchise Now</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/mio_amore_logo.svg" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+    <style>
+        html{
+  scroll-behavior: smooth !important;
+}
+    </style>
+</head>
+
+<body>
+    <div class="container-fluid bg-primary py-3 d-none d-md-block">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 text-center text-lg-left mb-2 mb-lg-0">
+                    <div class="d-inline-flex align-items-center">
+                        <a href="index.html#faqs" class="text-white pr-3" href="">FAQs</a>
+                        <span class="text-white">|</span>
+                        <a href="contact.html" class="text-white px-3" href="">Help</a>
+                        <span class="text-white">|</span>
+                        <a href="contact.html" class="text-white pl-3" href="">Support</a>
+                    </div>
+                </div>
+                <div class="col-md-6 text-center text-lg-right">
+                    <div class="d-inline-flex align-items-center">
+                        <a class="text-white px-3" href="">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a class="text-white px-3" href="">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Navbar Start -->
+    <div class="container-fluid position-relative nav-bar p-0">
+        <div class="container-lg position-relative p-0 px-lg-3" style="z-index: 9;">
+            <nav class="navbar navbar-expand-lg bg-white navbar-light shadow p-lg-0">
+                <a href="index.html" class="navbar-brand d-block d-lg-none">
+                    <h1 class="m-0 display-4 text-primary"><span class="text-secondary">Mio Amore</h1>
+                </a>
+                <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-between" id="navbarCollapse">
+                    <div class="navbar-nav m-2 py-0">
+                       <img style="width: 80px;" src="./img/mio_amore_logo.svg" alt="">
+                    </div>
+                    <div class="navbar-nav m-2 py-0">
+                        <a href="index.html" class="nav-item nav-link">Home</a>
+                        <a href="about.html" class="nav-item nav-link">About</a>
+                        <a href="franchise-enquiry.html" class="nav-item nav-link active">Franchise Enquiry</a>
+                        <a href="contact.html" class="nav-item nav-link">Contact</a>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Header Start -->
+    <div class="jumbotron jumbotron-fluid page-header" style="margin-bottom: 90px;">
+        <div class="container text-center py-5">
+            <h1 class="text-white display-3 mt-lg-5">Franchise Enquiry</h1>
+            <div class="d-inline-flex align-items-center text-white">
+                <p class="m-0"><a class="text-white" href="">Home</a></p>
+                <i class="fa fa-circle px-3"></i>
+                <p class="m-0">Franchise Enquiry</p>
+            </div>
+        </div>
+    </div>
+    <!-- Header End -->
+
+
+    <!-- Franchise Enquiry Section -->
+<section class="franchise-section">
+  <div class="franchise-container">
+    <!-- Left Content -->
+    <div class="franchise-text">
+      <h2>Franchise <span>Enquiry</span></h2>
+      <p>
+        Are you ready to be part of one of India’s fastest-growing bakery brands? 🌟
+        Mio Amore invites passionate entrepreneurs to join our journey of spreading happiness, one delightful bite at a time. 
+      </p>
+      <p>
+        By becoming a Mio Amore franchise partner, you don’t just open a store—you become part of a family loved by millions. 
+        We provide complete support at every step, from outlet setup and design to product supply, training, marketing, and quality control. 
+        All you need is the passion to grow, and we’ll take care of the rest.
+      </p>
+      <p>
+        👉 Fill out the franchise enquiry form today and our team will connect with you to share details about investment, setup, and support.
+      </p>
+    </div>
+
+    <!-- Right Form -->
+    <div id="inquiry-form" class="franchise-form">
+      <form action="submit.php" method="POST">
+        <div class="form-group">
+          <input type="text" name="name" required>
+          <label>Name</label>
+        </div>
+        <div class="form-group">
+          <input type="email" name="email" required>
+          <label>Email</label>
+        </div>
+        <div class="form-group">
+          <input type="text" name="phone" required>
+          <label>Phone</label>
+        </div>
+        <div class="form-group">
+          <input type="text" name="city" required>
+          <label>City</label>
+        </div>
+        <div class="form-group">
+          <textarea name="message" rows="4" required></textarea>
+          <label>Message</label>
+        </div>
+        <button type="submit">Submit Enquiry</button>
+      </form>
+    </div>
+    <div id="formMessage" class="mt-3"></div>
+  </div>
+</section>
+
+<!-- CSS -->
+<style>
+.franchise-section {
+  padding: 80px 20px;
+  background: #fff5fa;
+}
+
+.franchise-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 50px;
+  align-items: start;
+}
+
+.franchise-text h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 20px;
+}
+.franchise-text h2 span {
+  color: #963a94;
+}
+.franchise-text p {
+  font-size: 1.05rem;
+  color: #444;
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.franchise-form {
+  background: #fff;
+  padding: 35px 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(166, 44, 131, 0.15);
+}
+
+.franchise-form form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group {
+  position: relative;
+  margin-bottom: 25px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  background: none;
+  transition: border 0.3s ease;
+}
+
+.form-group label {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  font-size: 1rem;
+  color: #777;
+  pointer-events: none;
+  transition: 0.3s ease;
+  background: #fff;
+  padding: 0 5px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #963a94;
+}
+
+.form-group input:focus + label,
+.form-group input:valid + label,
+.form-group textarea:focus + label,
+.form-group textarea:valid + label {
+  top: -8px;
+  left: 10px;
+  font-size: 0.85rem;
+  color: #963a94;
+}
+
+button {
+  padding: 14px;
+  background: #963a94;
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+button:hover {
+  background: #963a94;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .franchise-container {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+
+
+
+    <!-- Testimonial Start -->
+    <div class="container-fluid py-5">
+        <div class="container py-5">
+            <div class="row justify-content-center">
+                <div class="col-lg-6">
+                    <h1 class="section-title position-relative text-center mb-5">What Clients Say About Us</h1>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="owl-carousel testimonial-carousel">
+                        <div class="text-center">
+                            <i class="fa fa-3x fa-quote-left text-primary mb-4"></i>
+                            <h4 class="font-weight-light mb-4">Opening a Mio Amore outlet in Mumbai was a big step for me, but the response has been excellent. People already recognized the brand, and the product range attracts all age groups. The company’s support in setting up and marketing really helped me get noticed in a competitive city like this.</h4>
+                            <h5 class="font-weight-bold m-0">Surya Gokhale</h5>
+                            <span>Mumbai</span>
+                        </div>
+                        <div class="text-center">
+                            <i class="fa fa-3x fa-quote-left text-primary mb-4"></i>
+                            <h4 class="font-weight-light mb-4">When I first thought about taking a Mio Amore franchise, I wasn’t sure because I had no experience in this field. But the company guided me at every step. From setting up the shop to staff training, they made things very simple. Today, my outlet is running smoothly and profitably.</h4>
+                            <h5 class="font-weight-bold m-0"> Sourav Dey</h5>
+                            <span>Kolkata</span>
+                        </div>
+                        <div class="text-center">
+                            <i class="fa fa-3x fa-quote-left text-primary mb-4"></i>
+                            <h4 class="font-weight-light mb-4">Started my outlet three years ago, and the returns have been consistent. The investment was reasonable compared to other food businesses, and with Mio Amore’s strong supply chain, I never face issues with product availability. I’m happy with the decision.</h4>
+                            <h5 class="font-weight-bold m-0">Rajesh Jha</h5>
+                            <span> Siliguri</span>
+                        </div>
+                        <div class="text-center">
+                            <i class="fa fa-3x fa-quote-left text-primary mb-4"></i>
+                            <h4 class="font-weight-light mb-4">Mio Amore has always been loved in Kolkata, and now people in Ahmedabad are embracing it too. Customers here already knew the brand and are delighted to finally get a taste of it. It’s exciting to see Mio Amore finding a home here in Ahmedabad</h4>
+                            <h5 class="font-weight-bold m-0">Rahul Mehta</h5>
+                            <span>Ahmedabad</span>
+                        </div>
+                        <div class="text-center">
+                            <i class="fa fa-3x fa-quote-left text-primary mb-4"></i>
+                            <h4 class="font-weight-light mb-4">What I noticed after opening is that people already know the name Mio Amore. Customers trust the products, so we don’t have to struggle much to build sales. Festivals and birthdays bring in a lot of orders, which keeps the business growing.</h4>
+                            <h5 class="font-weight-bold m-0">Anjali Gupta</h5>
+                            <span>Asansol</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Testimonial End -->
+
+
+  <!-- Footer Start -->
+    <div class="container-fluid footer bg-light py-5" style="margin-top: 90px;">
+        <div class="container text-center py-5">
+            <div class="row">
+                <div class="col-12 mb-4">
+                    <img src="./img/mio_amore_logo.svg">
+                </div>
+                <div class="col-12 mt-2 mb-4">
+                    <div class="row">
+                        <div class="col-sm-6 text-center text-sm-right border-right mb-3 mb-sm-0">
+                            <h5 class="font-weight-bold mb-2">Get In Touch</h5>
+                            <p class="mb-2">Mumbai</p>
+                            <p class="mb-0">+012 345 67890</p>
+                        </div>
+                        <div class="col-sm-6 text-center text-sm-left">
+                            <h5 class="font-weight-bold mb-2">Opening Hours</h5>
+                            <p class="mb-2">Mon – Sat, 8AM – 5PM</p>
+                            <p class="mb-0">Sunday: Closed</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12">
+                    <p class="m-0">&copy; <a href="#">mioamorefranshiseshop.in</a>. All Rights Reserved.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-secondary px-2 back-to-top"><i class="fa fa-angle-double-up"></i></a>
+    <script> 
+     document.getElementById("inquiryForm").addEventListener("submit", function(e){
+  e.preventDefault();
+
+  let formData = new FormData(this);
+
+  fetch("submit.php", {
+    method: "POST",
+    body: formData
+  })
+  .then(response => response.text())
+  .then(data => {
+    document.getElementById("formMessage").innerHTML = data;
+    document.getElementById("inquiryForm").reset(); // Form clear
+  })
+  .catch(error => {
+    document.getElementById("formMessage").innerHTML = "<p style='color:red'>Error submitting form!</p>";
+  });
+});
+</script>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/isotope/isotope.pkgd.min.js"></script>
+    <script src="lib/lightbox/js/lightbox.min.js"></script>
+
+    <!-- Contact Javascript File -->
+    <script src="mail/jqBootstrapValidation.min.js"></script>
+    <script src="mail/contact.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
